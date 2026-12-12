@@ -17,4 +17,4 @@ O script lê um arquivo bruto na pasta `data/`, aplica as regras de limpeza e pa
 
 1. Acesse a pasta do projeto no terminal:
    ```bash
-   cd limpar-processos
+   cd limpar-processos 
